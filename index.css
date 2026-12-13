@@ -1,0 +1,256 @@
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    margin: 0;
+}
+
+
+.instrument-serif-regular {
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.instrument-serif-regular-italic {
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.title{
+    font-family: "Instrument Serif", serif;
+    font-size: 7vw;
+    font-weight: 400;
+    text-align: center;
+    
+    margin-top: 0%;
+}
+
+.me{
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    width: 40%;
+    margin-top:-20%;
+}
+
+.subtitle{
+    font-family: "Instrument Serif", serif;
+    font-size: 1.4vw;
+    font-weight: 400;
+    margin-top: -40%;
+    width: 20%;
+    margin-left: 20%;
+
+}
+
+.contact-btn{
+    display: flex;
+    margin-left: 70%;
+    margin-top: -20%;
+    background-color: #000000;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: "Instrument Serif", serif;
+    font-size: 2vw;
+    border-radius: 15px;
+
+}
+
+.container {
+    background: linear-gradient(to bottom,rgba(255, 255, 255, 0),black);
+    height: 30vh;
+    display: flex;
+    margin-top:14%;
+    z-index: 2;
+
+}
+
+.round_2{
+    background-color: #000000;
+    margin-top: 0%;
+    height: 200vh;
+    
+}
+.langs{
+    justify-content: center;
+    align-items: center;
+    display:flex;
+    gap:2%;
+
+}
+
+.lang{
+    font-family: "Advent Pro", serif;
+    color: rgb(0, 0, 0);
+    font-size: 2vw;
+    font-weight: 300;
+    background-color: #D9D9D9;
+    width:17%;
+    height: 29%;
+    border-radius: 15px;
+    margin-left: 20%;
+    /*margin-top:5%;*/
+}
+
+.lang2{
+    font-family: "Advent Pro", serif;
+    color: rgb(0, 0, 0);
+    font-size: 2vw;
+    font-weight: 300;
+    background-color: #D9D9D9;
+    width:17%;
+    height: 29%;
+    border-radius: 15px;
+    margin-left: auto;
+    margin-right: auto;
+    /*margin-top: auto;*/
+}
+
+.lang3{
+    font-family: "Advent Pro", serif;
+    color: rgb(0, 0, 0);
+    font-size: 2vw;
+    font-weight: 300;
+    background-color: #D9D9D9;
+    width:17%;
+    height: 29%;
+    border-radius: 15px;
+    margin-left: auto;
+    margin-right: 20%;
+    /*margin-top: auto;*/
+}
+
+.round_3{
+    background-color: #000000;
+    margin-top: -30%;
+    height: 200vh;
+}
+
+
+.carousel{
+    margin: 100px auto;
+    width: 90%;
+    border: 5px solid;
+    display: flex;
+    overflow-x: auto;
+}
+
+.carousel::-webkit-scrollbar {
+    display: none;
+}
+
+@keyframes spin {
+    from {
+        translate:0%;
+    }
+    to {
+        translate: -100%;
+    }
+}
+
+
+.card {
+    flex: 0 0 3.5em;
+    height: 6.5em;
+    padding: 1em;
+    background: #D9D9D9;
+    font-size: 3rem;
+    border-radius: 0.5em;
+    text-align: center;
+    align-content: center;
+}
+
+.group{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    animation:spin 10s infinite linear;
+    padding-right: 1em;
+}
+
+.round_4{
+    background-color: #000000;
+    margin-top: -60%;
+    height: 200vh;
+}
+
+
+.round_5{
+    background-color: #000000;
+    margin-top: -50%;
+    height: 200vh;
+}
+
+.contactme{
+    background-color: #D9D9D9;
+    width:65%;
+    margin-left: auto;
+    margin-right: auto;
+    height: 50%;
+    border-radius: 25px;
+
+}
+
+
+
+.button:hover{
+    background: #000000;
+}
+a{
+    text-decoration:none;
+}
+
+
+
+
+
+@media (max-width: 700px){
+    .hero{ height: 125vw; }
+    .title{ font-size: 11vw; }
+    .me{ height: 70%; }
+    .subtitle{ left: 6%; top: 24vw; width: 42%; font-size: 14px; }
+    .socials img{ width: 9vw; }
+    .contact-btn{ right: 6%; top: 24vw; padding: 2vw 5vw; }
+    .intro{ width: 100%; }
+    .card{ flex-basis: 38vw; }
+    .parram{ flex-direction: column; }
+    .parram img{ width: 100%; }
+    .contactme{ width: 92%; padding: 6vw; }
+    .round_4{ display:flex;padding-top:50%;}
+
+}
+
+@media (prefers-reduced-motion: reduce){
+    .group{ animation: none; }
+}
+
+
+
+.submit{
+    background-color:grey;
+    color:white;
+    font-family: "Instrument Serif";
+    border-radius:5px;
+    height: 8%;
+    width:10%;
+    font-size:20px;
+    display: block;
+margin-left: 7%;
+margin-top:2%;
+    
+    
+}
+
+
+.submit:hover{
+    background-color:rgb(175, 174, 174);
+}
